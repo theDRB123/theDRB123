@@ -7,9 +7,6 @@
 ### Find me here, 
 <div>
     &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
-    <a href="https://www.linkedin.com/in/dhruv-bhanushali-92617224a">
-    <img src="./icons/linkedin.png" height=40/>
-    </a>
     &nbsp; &nbsp; &nbsp;
     <a href="https://codeforces.com/profile/theDRB">
     <img src="./icons/codeforces.png" height=40/>
